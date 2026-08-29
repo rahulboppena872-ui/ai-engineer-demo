@@ -9,7 +9,7 @@ from src.crawler.arxiv import (
 )
 
 
-async def collect_research_papers(limit=20):
+async def collect_research_papers(limit=1000):
     """
     Collect real research papers from ArXiv and enrich
     them with GitHub repository information.
